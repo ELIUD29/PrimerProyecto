@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reproductor de Video</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        body {
+            background-color: #0d569b;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            }
+            .contenedor-video {
+            background-color: rgb(8, 58, 183);
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(204, 71, 14, 0.2);
+            text-align: center;
+            max-width: 720px;
+            width: 90%;
+            }
+        video {
+            width: 100%;
+            border-radius: 10px;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor-video">
+        <h2>Mi Video</h2>
+        <video controls>
+            <source src="13619613_1920_1080_25fps.mp4" type="video/mp4">
+        </video>
+    </div>
+</body>
+<footer>
+</footer>
+</html>

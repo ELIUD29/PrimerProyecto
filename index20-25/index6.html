@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas para insertar audio y video</title>
+    <style>
+        body{
+            background-color: cadetblue;
+        }
+        h1{
+            text-align: justify;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        p{
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            text-align: center;
+        }
+        ul,ol{
+            margin-left: 20px;
+        }
+        ul{
+            list-style-type: square;
+        }
+        ul ul{
+            list-style-type: circle;
+        }
+        ol{
+            list-style-type: decimal;
+        }
+        ol ol {
+            list-style-type: lower-alpha;
+        }
+    </style>
+</head>
+<body>
+    <h1>Que etiquetas se utilizan para insertar audio o video en HTML</h1>
+    <h2>Para un audio</h2>
+    <p>Estas son las etiquetas que podemos utilizar para hacer un reproductor de música sensillo:</p>
+    <ul>
+        <li>Para un Audio
+            <ul>
+                <li> < div clas="reproductor" ></li>
+                <li> < /audio controls > < /audio ></li>
+                <li> < source src="Mi canción mp3" type="audio mp3"</li>
+            </ul>
+        </li>
+    </ul>
+    <h2>Para un video</h2>
+    <p>Estas son las etiquetas que podemos utilizar para hacer un reproductor de video</p>
+    <ul>
+        <li>Para un video 
+            <ul>
+                <li> < div class="contenedor-video"< /div> </li>
+                <li> < video controls> < /video> </li>
+                <li> < source src="Mi video mp4" type="video/mp4"</li>
+            </ul>
+        </li>
+    </ul>
+</body>
+<footer>
+</footer>
+</html>

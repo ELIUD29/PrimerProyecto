@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reproductor de Música</title>
+        <link rel="stylesheet" href="estilos.css">
+    <style>
+    body {
+        background-color: #2727b4;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    h1{
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        justify-content: center;
+    }
+    .reproductor {
+        background-color: rgb(25, 138, 153);
+        padding: 20px 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(40, 151, 133, 0.2);
+        text-align: center;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    audio {
+        width: 100%;
+        margin-top: 15px;
+    }
+    </style>
+</head>
+<body>
+    <h1>Mi reproductor de Música</h1>
+    <div class="reproductor">
+        <h2>Mi Cancion</h2>
+        <audio controls>
+            <source src="longnight.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+<footer>
+</footer>
+</body>
+</html>
